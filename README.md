@@ -1,5 +1,9 @@
 # 项目开发规范与 Claude Skills
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/zhangloveyan/backend-skill/version.svg)](https://yarkr.com/arks/zhangloveyan/backend-skill)
+<!-- yarkr:badges:end -->
+
 > 基于 Java Spring Boot 的企业级项目开发规范，配套 Claude Code 技能集，实现标准化、自动化的开发流程。
 
 ## 📋 版本历史
@@ -255,3 +259,37 @@ backend-skill/
 ---
 
 **让开发更标准，让质量更可靠！** 🚀
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/zhangloveyan/backend-skill) as the ark [zhangloveyan/backend-skill](https://yarkr.com/arks/zhangloveyan/backend-skill), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync zhangloveyan/backend-skill
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:zhangloveyan/backend-skill/proj-analyze-design
+npx yarkr-cli add skill:zhangloveyan/backend-skill/proj-analyze-req
+npx yarkr-cli add skill:zhangloveyan/backend-skill/proj-change
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add zhangloveyan/backend-skill
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/zhangloveyan/backend-skill`.
+<!-- yarkr:install:end -->
